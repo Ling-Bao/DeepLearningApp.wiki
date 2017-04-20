@@ -15,3 +15,4 @@ Welcome to the DeepLearningApp wiki!
 
 ---
 ## 4 模型结构
+![模型结构](https://github.com/Ling-Bao/DeepLearningApp/blob/master/MnistClassify/nn.jpg)
