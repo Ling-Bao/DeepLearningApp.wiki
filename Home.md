@@ -1,0 +1,17 @@
+Welcome to the DeepLearningApp wiki!
+
+# 应用一 MNIST分类
+## 1 Tensorflow版本
+* 0.11
+
+---
+## 2 功能
+* 用于tensorflow学习和深度学习入门
+
+---
+## 3 模型训练
+* cd DeepLearningApp/MnistClassify/
+* python first_cnn.py
+
+---
+## 4 模型结构
