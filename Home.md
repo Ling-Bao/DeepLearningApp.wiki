@@ -14,5 +14,10 @@ Welcome to the DeepLearningApp wiki!
 * python first_cnn.py
 
 ---
-## 4 模型结构
+## 4 tensorboard可视化训练和测试log
+* tensorboard --logdir=./log/train
+* tensorboard --logdir=./log/test
+
+---
+## 5 模型结构
 ![模型结构](https://github.com/Ling-Bao/DeepLearningApp/blob/master/MnistClassify/nn.jpg)
